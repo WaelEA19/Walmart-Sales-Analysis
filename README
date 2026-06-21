@@ -119,4 +119,12 @@ All visualizations are available in the `images/` folder:
 
 ---
 
+## Dataset
+
+The dataset used in this project is publicly available on Kaggle:
+
+https://www.kaggle.com/datasets/mikhail1681/walmart-sales
+
+It contains weekly sales data for Walmart stores along with economic indicators such as CPI, fuel price, and unemployment rate.
+
 ## Project Structure
