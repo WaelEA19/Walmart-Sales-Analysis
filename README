@@ -1,0 +1,122 @@
+## Author
+
+**Name:** Wael El Assili
+**Role:** Data Science Student at University of Central Florida
+**Project:** Walmart Sales Analysis  
+**Focus:** Exploratory Data Analysis (EDA) & Business Insights
+
+# Walmart Sales Analysis Project
+
+## Project Overview
+
+This project analyzes Walmart sales data to identify key business insights such as store performance, sales trends, and the impact of external factors like holidays, fuel prices, and unemployment.
+
+The goal is to demonstrate practical data analysis skills using Python, data visualization, and exploratory data analysis (EDA).
+
+---
+
+## Dataset Description
+
+The dataset contains weekly sales data for multiple Walmart stores along with economic indicators.
+
+### Features:
+- Store: Store ID
+- Date: Week of sales
+- Weekly_Sales: Sales amount per week
+- Holiday_Flag: Whether the week includes a holiday (1 = Yes, 0 = No)
+- Temperature: Local temperature
+- Fuel_Price: Fuel price in the region
+- CPI: Consumer Price Index
+- Unemployment: Unemployment rate
+
+---
+
+## Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+---
+
+## Data Cleaning & Preparation
+
+- Converted `Date` column to datetime format
+- Extracted `Month` and `Year`
+- Checked and confirmed no missing values
+- Ensured correct data types for analysis
+
+---
+
+## Exploratory Data Analysis (EDA)
+
+### 1. Top Performing Stores
+
+Stores were ranked based on total weekly sales.
+
+**Insight:**
+Some stores significantly outperform others, indicating uneven performance distribution across locations.
+
+---
+
+### 2. Sales Trend Over Time
+
+Analyzed how sales change across months and years.
+
+**Insight:**
+Sales show seasonal variation, with certain months performing better than others.
+
+---
+
+### 3. Holiday Impact on Sales
+
+Compared average sales during holiday vs non-holiday weeks.
+
+**Insight:**
+Holiday weeks generally show higher sales, indicating increased consumer spending.
+
+---
+
+### 4. Economic Factors vs Sales
+
+Analyzed relationship between:
+- Fuel prices
+- Unemployment
+- CPI
+and Weekly Sales
+
+**Insight:**
+External economic factors show varying levels of influence on sales performance.
+
+---
+
+## Key Findings
+
+- A small number of stores generate the majority of total sales
+- Holiday periods positively impact sales
+- Sales vary across time, showing seasonal trends
+- Economic indicators may influence consumer behavior
+
+---
+
+## Business Recommendations
+
+- Focus on improving underperforming stores
+- Increase stock and marketing during holiday seasons
+- Monitor economic indicators for demand forecasting
+- Use historical trends for inventory planning
+
+---
+
+## Visualizations
+
+All visualizations are available in the `images/` folder:
+- Top 10 Stores by Sales
+- Monthly Sales Trends
+- Holiday vs Non-Holiday Comparison
+
+---
+
+## Project Structure
